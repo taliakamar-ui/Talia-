@@ -24,7 +24,6 @@ Download the repository.
 Open the Stata do-file located in the "code/" folder and run it. The script will import the original Excel dataset from "data/raw/".
 Statistical results and graphs will be generated in "output". 
 
-Repository Structure
 
 Gold-Price-Forecasting/
 --README.md
@@ -37,6 +36,23 @@ Gold-Price-Forecasting/
    --tables/
 --paper/
 --dashboard/
+
+## Repository Structure
+
+```text
+Talia-/
+├── README.md
+├── code/
+│   └── Analysis_Gold_Forecasting.do
+├── data/
+│   ├── raw/
+│   └── clean/
+├── output/
+│   ├── figures/
+│   └── tables/
+└── paper/
+    └── Gold Forecasting Project.pdf
+```
 
 
 
