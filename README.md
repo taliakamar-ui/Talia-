@@ -27,24 +27,26 @@ Statistical results and graphs will be generated in "output".
 
 
 
-## Repository Structure
-
-```text
 Talia-/
+│
 ├── README.md
+│
 ├── code/
 │   └── Analysis_Gold_Forecasting.do
+│
+├── dashboard/
+│   └── README.md
+│
 ├── data/
 │   ├── raw/
 │   └── clean/
+│
 ├── output/
 │   ├── figures/
 │   └── tables/
-├── paper/
-│   └── Gold Forecasting Project.pdf
-└── dashboard/
-    └── README.md
-```
+│
+└── paper/
+    └── Gold Forecasting Project.pdf
 
 
 
