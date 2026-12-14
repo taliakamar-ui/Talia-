@@ -26,6 +26,7 @@ Open the Stata do-file located in the "code/" folder and run it. The script will
 Statistical results and graphs will be generated in "output". 
 
 
+## Repository Structure
 
 Talia-/
 │
