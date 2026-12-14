@@ -28,6 +28,7 @@ Statistical results and graphs will be generated in "output".
 
 ## Repository Structure
 
+
 Talia-/
 │
 ├── README.md
@@ -48,6 +49,3 @@ Talia-/
 │
 └── paper/
     └── Gold Forecasting Project.pdf
-
-
-
