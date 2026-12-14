@@ -25,17 +25,6 @@ Open the Stata do-file located in the "code/" folder and run it. The script will
 Statistical results and graphs will be generated in "output". 
 
 
-Gold-Price-Forecasting/
---README.md
---data/
-   --raw/
-   --clean/
---code/
---output/
-   --figures/
-   --tables/
---paper/
---dashboard/
 
 ## Repository Structure
 
