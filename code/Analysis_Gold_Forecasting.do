@@ -1,4 +1,32 @@
 *** Gold Forecasting Project
+/********************************************************************
+Project: Gold Prices, the U.S. Dollar Index, and Inflation
+Purpose: Analyze whether changes in the U.S. dollar and monthly
+         inflation improve forecasts of gold prices.
+
+Sample: January 2006 – December 2025
+Software: Stata 18
+
+Input:
+- Original monthly Excel dataset located in data/raw/
+
+Main procedures:
+1. Import and prepare monthly data
+2. Generate gold returns, dollar changes, and monthly inflation
+3. Calculate descriptive statistics
+4. Conduct ADF and KPSS stationarity tests
+5. Select VAR lag length
+6. Estimate VAR(2) and conduct Granger causality tests
+7. Conduct VAR residual diagnostic tests
+8. Generate out-of-sample forecasts
+9. Compare VAR(2), AR(2), and random-walk forecasts
+
+Outputs:
+- Statistical results
+- Forecast accuracy measures
+- Tables
+
+********************************************************************/
 
 *Import original Excel dataset
 import excel "C:\Users\talia\Downloads\Gold_Dollar_Inflation_VAR_Ready.xlsx", sheet("VAR Ready") firstrow clear
