@@ -40,8 +40,10 @@ Talia-/
 ├── output/
 │   ├── figures/
 │   └── tables/
-└── paper/
-    └── Gold Forecasting Project.pdf
+├── paper/
+│   └── Gold Forecasting Project.pdf
+└── dashboard/
+    └── README.md
 ```
 
 
