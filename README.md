@@ -19,6 +19,7 @@ U.S. Bureau of Labor Statistics. (n.d.). Consumer Price Index for all urban cons
 Yahoo Finance. (n.d.). Gold futures (GC=F): Historical data [Data set]., from https://finance.yahoo.com/quote/GC%3DF/history/
 
 Software Requirements: Stata 18 and Microsoft Excel 
+
 How to Replicate the Analysis:
 Download the repository.
 Open the Stata do-file located in the "code/" folder and run it. The script will import the original Excel dataset from "data/raw/".
